@@ -1,11 +1,11 @@
-// Maintenance mode is ON by default: the whole site shows the maintenance page.
+// Maintenance mode shows the maintenance page in place of the whole site. It is OFF.
 //
-// To bring the site back, set MAINTENANCE_DEFAULT to false below and deploy.
+// To take the site down, set MAINTENANCE_DEFAULT to true below and deploy.
 // (VITE_MAINTENANCE_MODE=true/false at build time overrides it if ever needed.)
 //
 //   VITE_MAINTENANCE_ETA="3:00 PM GMT"  optional: shown as "Expected back"
 
-const MAINTENANCE_DEFAULT = true;
+const MAINTENANCE_DEFAULT = false;
 
 const flag = (import.meta.env.VITE_MAINTENANCE_MODE as string | undefined)?.trim();
 
