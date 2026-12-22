@@ -22,7 +22,7 @@ import { trackPageView } from "@/lib/consent";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-// Maintenance mode: see lib/maintenance.ts (currently ON by default).
+// Maintenance mode: see lib/maintenance.ts (currently OFF).
 
 const queryClient = new QueryClient();
 
